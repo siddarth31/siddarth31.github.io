@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2026-08-29 16:11:00-0400
+date: 2026-12-02 16:11:00-0400
 inline: true
 related_posts: false
 ---
 
-We are hiring a Ph.D. student for Robotic Manipulation for Disassembly internship. Please apply <a href="https://merl.com/employment/internship-openings#OR0298">here.</a>
+We are hiring a Ph.D. student for a Summer 2026 Human-Guided Robot Learning Internship. Please apply <a href="https://merl.com/employment/internship-openings#OR0363">here.</a>
