@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-We are hiring a Ph.D. student for a Summer 2026 Human-Guided Robot Learning Internship. Please apply <a href="https://merl.com/employment/internship-openings#OR0363">here.</a>
+We are hiring a Ph.D. student for a Summer 2027 Human-Guided Robot Learning Internship. Please apply <a href="https://merl.com/employment/internship-openings#OR0363">here.</a>
